@@ -1,0 +1,6 @@
+{
+  "css.customData": [],
+  "tailwindCSS.experimental.configFile": null,
+  "css.lint.unknownAtRules": "ignore",
+  "html.validate.styles": false
+}
