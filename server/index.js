@@ -26,6 +26,8 @@ const hf = new HfInference(process.env.HF_ACCESS_TOKEN);
 
 // 3. Enable CORS Middleware (Fixes the fetch failed error)
 app.use(cors());
+// Day 6 Feature: Serve uploaded audio files statically to the web browser
+app.use('/uploads', express.static('uploads'));
 app.use(express.json());
 
 // Configure Multer Storage for incoming audio files
